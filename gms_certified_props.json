@@ -1,10 +1,10 @@
 {
     "MANUFACTURER": "Google",
-    "MODEL": "Pixel 9",
-    "FINGERPRINT": "google/tokay_beta/tokay:CANARY/ZP11.261120.006/17159518:user/release-keys",
+    "MODEL": "Pixel 7",
+    "FINGERPRINT": "google/panther_beta/panther:CANARY/ZP11.261120.006/17159518:user/release-keys",
     "BRAND": "google",
-    "PRODUCT": "tokay_beta",
-    "DEVICE": "tokay",
+    "PRODUCT": "panther_beta",
+    "DEVICE": "panther",
     "RELEASE": "17",
     "VERSION.RELEASE": "17",
     "ID": "ZP11.261120.006",
@@ -15,12 +15,12 @@
     "SECURITY_PATCH": "2026-12-05",
     "VERSION.SECURITY_PATCH": "2026-12-05",
     "ro.build.version.security_patch": "2026-12-05",
-    "DEVICE_INITIAL_SDK_INT": "34",
-    "VERSION.DEVICE_INITIAL_SDK_INT": "34",
-    "ro.product.first_api_level": "34",
+    "DEVICE_INITIAL_SDK_INT": "33",
+    "VERSION.DEVICE_INITIAL_SDK_INT": "33",
+    "ro.product.first_api_level": "33",
     "ro.board.first_api_level": "32",
-    "ro.build.fingerprint": "google/tokay_beta/tokay:CANARY/ZP11.261120.006/17159518:user/release-keys",
+    "ro.build.fingerprint": "google/panther_beta/panther:CANARY/ZP11.261120.006/17159518:user/release-keys",
     "ro.build.id": "ZP11.261120.006",
-    "ro.product.device": "tokay",
-    "ro.product.name": "tokay_beta"
+    "ro.product.device": "panther",
+    "ro.product.name": "panther_beta"
 }
