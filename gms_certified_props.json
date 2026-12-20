@@ -1,10 +1,10 @@
 {
     "MANUFACTURER": "Google",
-    "MODEL": "Pixel 7",
-    "FINGERPRINT": "google/panther_beta/panther:CANARY/ZP11.261120.006/17159518:user/release-keys",
+    "MODEL": "Pixel 7a",
+    "FINGERPRINT": "google/lynx_beta/lynx:CANARY/ZP11.261120.006/17159518:user/release-keys",
     "BRAND": "google",
-    "PRODUCT": "panther_beta",
-    "DEVICE": "panther",
+    "PRODUCT": "lynx_beta",
+    "DEVICE": "lynx",
     "RELEASE": "17",
     "VERSION.RELEASE": "17",
     "ID": "ZP11.261120.006",
@@ -19,8 +19,8 @@
     "VERSION.DEVICE_INITIAL_SDK_INT": "33",
     "ro.product.first_api_level": "33",
     "ro.board.first_api_level": "32",
-    "ro.build.fingerprint": "google/panther_beta/panther:CANARY/ZP11.261120.006/17159518:user/release-keys",
+    "ro.build.fingerprint": "google/lynx_beta/lynx:CANARY/ZP11.261120.006/17159518:user/release-keys",
     "ro.build.id": "ZP11.261120.006",
-    "ro.product.device": "panther",
-    "ro.product.name": "panther_beta"
+    "ro.product.device": "lynx",
+    "ro.product.name": "lynx_beta"
 }
